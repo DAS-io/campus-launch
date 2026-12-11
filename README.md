@@ -20,9 +20,10 @@ Campus Launch is a verified, campus-only web platform built for cross-branch eng
 
 ## 🛠️ Tech Stack
 
-- **Frontend:** React, HTML5, CSS3, JavaScript
-- **Backend & Auth:** Firebase Authentication (College Email / USN verification) & Cloud Firestore
-
+- **Frontend:** HTML5, CSS3, Vanilla JavaScript (Single-Page App)
+- **Backend:** Python, FastAPI, Psycopg (PostgreSQL)
+- **Auth & Integrations:** Custom PBKDF2/HMAC Auth, OAuth (Google, GitHub, LinkedIn), GitHub Repo Sync, AI Help Assistant
+- **Deployment:** Render & Neon PostgreSQL
 ---
 
 ## 🗺️ Roadmap
